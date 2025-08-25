@@ -51,4 +51,5 @@ In machine learning, raw datasets often contain missing values and outliers that
 - Plots (in `plots/`):  
   - Missing values heatmap  
   - Fare boxplots (original, winsorized, log)  
+  - https://github.com/Jagrit-09/ML-Lab-Titanic (GitHub Repository)
 

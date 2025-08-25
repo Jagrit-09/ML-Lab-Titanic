@@ -1,0 +1,3 @@
+Original: 4.7793
+Winsorized: 1.7297
+Log1p: 0.3943

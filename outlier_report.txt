@@ -1,0 +1,2 @@
+Z-score outliers: 20
+IQR outliers: 116
